@@ -1,6 +1,8 @@
-_Like `gh-pages` but for packages!_
+`gh-packages` is a little CLI tool I created to take care of the package publishing logic for me.
 
-Publish your packages to NPM with one command.
+It creates a `gh-packages` branch with all your project's code, runs an optional custom command, and publishes your package on NPM.
+
+If you find it useful, please star the project on GitHub.
 
 ## Table of Contents
 
