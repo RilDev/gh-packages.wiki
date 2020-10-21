@@ -2,8 +2,11 @@
 
 It creates a `gh-packages` branch with all your project's code, runs an optional custom command, and publishes your package on NPM.
 
+If you are unsure about where to start, you can head over to the [Getting Started page](https://github.com/RilDev/gh-packages/wiki/Getting-Started)
+
 If you find it useful, please star the project on GitHub.
 
+<!--
 ## Table of Contents
 
 - [Installation](#installation)
@@ -243,3 +246,4 @@ Thanks to the people working on the [yargs](https://github.com/yargs/yargs) proj
 - [ ] publish to other platforms as well. ex: docker, maven, nuget, rubygems, pypi...
 - [ ] name branches differently in case user wants to upload his package on multiple platforms. ex: gh-packages-npm, gh-packages-pypi...
 - [ ] check how does NPM parse/updates files
+-->
