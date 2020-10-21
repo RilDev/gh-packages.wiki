@@ -1,5 +1,3 @@
-# gh-packages
-
 _Like `gh-pages` but for packages!_
 
 Publish your packages to NPM with one command.
@@ -229,18 +227,17 @@ Thanks to the people working on the [yargs](https://github.com/yargs/yargs) proj
 
 ## Todo
 
-- [ ] add test to know if `git init` has been run in the directory
-- [x] add user custom command option `-c` or `--command`
-- [ ] add `--help` and `-h` option
-- [x] add package.json implementation example `"package": "gh-packages"`
-- [x] add `VERSION=major ~~COMMAND="mv cli.js index.js && rm .gitignore"~~ npm run package` example
+- [x] add `--help` and `-h` option
+- [x] add info message on top of README.md to ask for feedback/feature request
+- [ ] refactor `README` to make it a 30 second read
+- [ ] create a wiki to explain all aspects of the project
+- [ ] test code. get at least 80% code coverage.
+- [x] comment code well
+- [x] refactor code
+- [x] remove automatic push of `package.json` on master
+- [ ] do one-line commit in `package.json` of the `"version"` line, complete with version number
+- [x] when pass invalide version bump, exit(1)
 - [ ] add `--platform` and `-p` option to choose to publish on NPM or on GitHub
 - [ ] publish to other platforms as well. ex: docker, maven, nuget, rubygems, pypi...
 - [ ] name branches differently in case user wants to upload his package on multiple platforms. ex: gh-packages-npm, gh-packages-pypi...
 - [ ] check how does NPM parse/updates files
-- [ ] add info message on top of README.md to ask for feedback/feature request
-- [ ] add docsify documentation
-- [ ] add docsify to thanks section
-- [ ] test code. get at least 80% code coverage.
-- [ ] comment code well
-- [ ] refactor code
