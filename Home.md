@@ -2,9 +2,9 @@
 
 It creates a `gh-packages` branch with all your project's code, runs an optional custom command, and publishes your package on NPM.
 
-For a general overview of the project, please read the [README file](https://github.com/RilDev/gh-packages#readme)
+For a general overview of the project, please read the [README file](https://github.com/RilDev/gh-packages#readme).
 
-If you are unsure about where to start, you can head over to the [Getting Started page](https://github.com/RilDev/gh-packages/wiki/Getting-Started)
+If you are unsure about where to start, you can head over to the [Getting Started page](https://github.com/RilDev/gh-packages/wiki/Getting-Started).
 
 If you find it useful, please star the project on GitHub.
 
